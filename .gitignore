@@ -1,0 +1,5 @@
+firmware/src/secrets.h
+firmware/.pio/
+mcp/.venv/
+__pycache__/
+firmware/.vscode/settings.json
