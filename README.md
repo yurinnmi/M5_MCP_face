@@ -132,3 +132,9 @@ Python スクリプトは Claude Code と同じものを使う。登録先だけ
 - PlatformIO の `platform` は `platformio/espressif32@6.13.0` に固定している。バージョン未指定だと、PC に入っている pioarduino 版が選ばれ、PlatformIO 本体の Python 環境を書き換えようとする。
 - M5Stack の電源が切れていても、`happy` はエラーにならず「届きませんでした」と返すだけなので、Claude Code の作業は止まらない。
 - 認証なしの HTTP なので、信頼できる LAN 内でのみ使う。
+
+## ライセンス
+
+[MIT License](LICENSE)
+
+使用しているライブラリ（M5Unified、M5GFX、M5Stack-Avatar、MCP Python SDK など）は、それぞれのライセンスに従う。
