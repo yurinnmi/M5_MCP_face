@@ -67,9 +67,3 @@
 - **コマンドプロンプトでも可：** `claude mcp add` はコマンドプロンプトからでも実行できる。
 - **許可ダイアログ：** `happy` の初回呼び出しで許可を求められる。「常に許可」を選ぶか、`settings.json` の `permissions.allow` に `mcp__m5face__happy` を入れる。
 - **ユーザー用 `CLAUDE.md` の影響範囲：** `%USERPROFILE%\.claude\CLAUDE.md` は m5face と関係のないセッションにも読み込まれる。気になる場合はデモ用フォルダの `CLAUDE.md` に移す。
-
-## 次のステップ（仕様書の本体）
-
-- `happy` を `react`（emotion 4種 + 吹き出し）に広げる
-- フック（`PreToolUse` / `Stop`）で「作業中」「完了」を出す
-- 日本語フォント（パーティション変更が必要な見込み）
