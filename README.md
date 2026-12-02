@@ -2,6 +2,8 @@
 
 Claude Code が「嬉しい」と感じたときに、M5Stack のアバターが10秒間にこにこ顔になる。
 
+※ここでいう「嬉しい」は、AIが人間と同じように感情を持っているという意味ではなく、会話の文脈から嬉しさを表現する場面だと判断する、という意味です。
+
 ```
 Claude Code ──(stdio)── mcp/m5face_mcp.py ──HTTP POST /happy──▶ M5Stack
                          （happy ツール）                        10秒 Happy → Neutral
